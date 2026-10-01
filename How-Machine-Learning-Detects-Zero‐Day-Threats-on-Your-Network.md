@@ -97,5 +97,3 @@ When evaluating any such solution, organizations commonly consider detection acc
 - ML detection works best as part of a layered security strategy rather than as a standalone control.
 
 ---
-
-I can also put this in a Word doc or Markdown file, or adjust the length, add an FAQ section, or draft a meta title and description for SEO.
