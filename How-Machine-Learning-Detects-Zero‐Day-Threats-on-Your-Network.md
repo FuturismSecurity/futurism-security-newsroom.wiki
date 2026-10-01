@@ -84,7 +84,7 @@ For these reasons, ML detection is generally treated as one layer in a broader s
 
 ## Where AI-Based Network Intrusion Detection Fits
 
-AI-based network intrusion detection systems (NIDS) apply these ML techniques to network traffic analysis. Solutions in this category, including [[Futurism Security's AI-based NIDS](https://www.futurismsecurity.com/solutions/ai-based-network-intrusion-detection-systems/)](https://www.futurismsecurity.com/solutions/ai-based-network-intrusion-detection-systems/), describe using self-learning models that build an understanding of normal network behavior and flag deviations in real time. They typically integrate with existing tools such as firewalls and SIEM platforms, and can cover threat types including insider activity, advanced persistent threats, and DDoS attempts.
+[AI Based network intrusion](https://www.futurismsecurity.com/solutions/ai-based-network-intrusion-detection-systems/) apply these ML techniques to network traffic analysis. Solutions in this category, including, describe using self-learning models that build an understanding of normal network behavior and flag deviations in real time. They typically integrate with existing tools such as firewalls and SIEM platforms, and can cover threat types including insider activity, advanced persistent threats, and DDoS attempts.
 
 When evaluating any such solution, organizations commonly consider detection accuracy, false-positive rates, integration with existing infrastructure, response automation options, and the vendor's approach to model updates.
 
